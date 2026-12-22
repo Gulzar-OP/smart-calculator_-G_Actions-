@@ -1,0 +1,39 @@
+.calculator {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #00000015;
+}
+
+h1 {
+    text-align: center;
+    color: #0f172a;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 16px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+h2 {
+    text-align: center;
+    color: green;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
